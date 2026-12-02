@@ -3,19 +3,18 @@
 
 # Veriseti Hakkında Bilgiler
 * Olduğu haliyle Ultralytics YOLOv5 (v6.2 branch'iyle denenmiştir) ile uyumlu formattadır.
-* **21.978 eğitim, 2.834 doğrulama** karesi var (toplam 24.812). Bu kareler 42 YouTube videosundan çıkarılmıştır. Ayrıntılı dağılım için: [ANALYTICS.md](ANALYTICS.md).
-* Videolar ağırlıklı olarak iki kanaldan alınmıştır: [Süleyman Demir](https://www.youtube.com/channel/UC6niKT4b2D9rVnyHpC1O2BQ) (14 video, karelerin %30,7'si) ve [Hakan ARAS](https://www.youtube.com/channel/UC7pS6oZJSK5NDul0Tuc3ROA) (10 video, %29,6). Geri kalanlar farklı FPV kanallarındandır. Her videonun bağlantısı, kanalı ve yükleme tarihi [sources.csv](sources.csv) dosyasındadır. Kaynakların nasıl tespit edildiği ve kaynağı bulunamayan 9 video için: [SOURCES.md](SOURCES.md).
+* **21.978 eğitim, 2.834 doğrulama** karesi var (toplam 24.812). Bu kareler 42 videodan çıkarılmıştır: 41'i YouTube'da herkese açık yayımlanmış videolar, 1'i OTUS UCAV takımının kendi çekimi. Ayrıntılı dağılım için: [ANALYTICS.md](ANALYTICS.md).
+* YouTube videoları ağırlıklı olarak iki kanaldan alınmıştır: [Süleyman Demir](https://www.youtube.com/channel/UC6niKT4b2D9rVnyHpC1O2BQ) (14 video, karelerin %30,7'si) ve [Hakan ARAS](https://www.youtube.com/channel/UC7pS6oZJSK5NDul0Tuc3ROA) (10 doğrulanmış video, %29,6). Geri kalanlar farklı FPV kanallarındandır. Her videonun bağlantısı, kanalı ve yükleme tarihi [sources.csv](sources.csv) dosyasındadır. Kaynakların nasıl tespit edildiği ve kaynağı doğrulanamayan 8 video için: [SOURCES.md](SOURCES.md).
 * Videolar, uçuşun hızına ve model uçakların görüntüdeki konumlarının değişim hızına göre 3–10 FPS arası değerlerle karelere ayrılmıştır. Dosya adlarından hangi videodan geldikleri görülebilir. Bu veri seti hazırlandıktan sonra yüklenen yeni videoları da gözden geçirmek isteyebilirsiniz.
 * Bütün görüntüler drone ya da model uçak üzerinden çekilmiş model uçak görüntüleridir. Kareler uygun ışıkta yakalanmış, ufuk çizgisinin altı ve üstü arasındaki dağılıma dikkat edilmiştir.
 * Ufuk çizgisinin altındaki arka planın yarışma alanına (Samsun Çarşamba Havalimanı) benzemesi genelde gözetilmiştir.
 * Eğitim/doğrulama ayrımı **kare bazında** yapılmıştır: aynı videodan kareler iki sette de bulunur. Doğrulama skorları bu yüzden iyimser olabilir. Genelleme ölçmek istiyorsanız video bazında yeniden bölmenizi öneririz (`sources.csv` bunun için kullanılabilir).
 
-# Görüntülerin hakları ve kullanım
-* Görüntülerin hakları video sahiplerine aittir. Kaynak videoların hiçbiri Creative Commons lisanslı değildir (standart YouTube lisansı).
-* Veri seti hazırlanırken video sahiplerinden **açık izin alınmamıştır**. Veri seti öğrenci yarışması kapsamında, araştırma ve eğitim amacıyla hazırlanmıştır.
-* Bu nedenle görüntüleri yeniden dağıtmadan, araştırma veya eğitim amacıyla kullanmanızı öneririz. Raporlarınızda video sahiplerini de anmanız rica olunur (bkz. `sources.csv`).
-* Repodaki lisans etiketleri, kodu ve belgeleri kapsar. Görüntülerin kendisini kapsamaz.
-* **Kaldırma talebi:** Görüntülerinizin veri setinden çıkarılmasını istiyorsanız bir issue açın ya da aşağıdaki iletişim yollarından bana ulaşın. Talep edilen videoya ait kareler kaldırılır.
+# Lisans
+* **Etiketler, `sources.csv` ve belgeler:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ([LICENSE-DATA](LICENSE-DATA), resmi metin İngilizcedir)
+* **Kod (`tools/`):** [Apache-2.0](LICENSE)
+* **Görüntüler:** Kareler, takımın kendi çekimi dışında, YouTube'da herkese açık yayımlanmış videolardan çıkarılmıştır. Bu görüntülerin telif hakları video sahiplerine aittir ve bu repodaki lisanslar görüntüleri kapsamaz. Veri seti araştırma ve eğitim amacıyla paylaşılmaktadır. Görüntüleri ticari amaçla kullanmak veya yeniden yayımlamak için video sahiplerine başvurun. Kaynaklar: [sources.csv](sources.csv). Raporlarınızda kaynak videoları da anmanız rica olunur.
+* **Kaldırma talebi:** Görüntülerinizin veri setinden çıkarılmasını istiyorsanız bir issue açın ya da aşağıdaki iletişim yollarından bana ulaşın; ilgili videoya ait kareler kaldırılır.
 
 # Atıf
 Bu veri setini bir raporda, makalede veya projede kullandıysanız lütfen atıf verin. GitHub'daki **"Cite this repository"** butonu [CITATION.cff](CITATION.cff) dosyasından APA ve BibTeX biçimlerini üretir.

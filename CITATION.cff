@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "Bu veri setini kullandıysanız lütfen aşağıdaki şekilde atıf verin. / If you use this dataset, please cite it as below."
+message: "Bu veri setini kullandıysanız lütfen aşağıdaki şekilde atıf verin."
 type: dataset
 title: "OTUS UCAV Teknofest 2022 Savaşan İHA Veri Seti"
 abstract: >-
   Teknofest 2022 Savaşan İHA Yarışması için OTUS UCAV takımı tarafından hazırlanan,
   YOLO formatında etiketlenmiş model uçak / sabit kanatlı İHA tespit veri seti.
-  42 YouTube videosundan çıkarılmış 24.812 kare (21.978 eğitim, 2.834 doğrulama).
+  42 videodan (41'i YouTube, 1'i takımın kendi çekimi) çıkarılmış 24.812 kare (21.978 eğitim, 2.834 doğrulama).
 authors:
   - family-names: "Kaynakcı"
     given-names: "Enes"
@@ -19,5 +19,6 @@ keywords:
   - yolo
   - teknofest
   - savasan-iha
+license: CC-BY-4.0
 version: "1.0"
 date-released: "2023-01-12"
