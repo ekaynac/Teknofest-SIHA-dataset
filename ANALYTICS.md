@@ -85,3 +85,26 @@ Not: doğrulama ayrımı video bazında değil kare bazında yapılmıştır; ay
 | 2020 | 5 |
 | 2021 | 11 |
 | 2022 | 15 |
+
+## Etiket istatistikleri
+
+- `training`: henüz hesaplanmadı (21.420 etiket dosyası). Doğrulama seti tam olarak hesaplandı. Doğrulama setindeki 54 karenin etiket dosyası yoktur; bunlar aşağıdaki boş kare sayısına dahil değildir.
+### validation
+
+| | Değer |
+|---|---|
+| Etiket dosyası | 2,780 |
+| Boş (arka plan) kare | 539 (19.4%) |
+| Toplam nesne | 2,413 |
+| Kare başına nesne (ort.) | 0.87 |
+| Sınıflar | {'0': 2413} |
+| Hatalı satır | 0 |
+| Bbox alanı medyanı (görüntünün oranı) | 0.4792% |
+
+| Bbox boyutu | Adet | Pay |
+|---|---:|---:|
+| çok küçük (<%0.05 alan) | 151 | 6.3% |
+| küçük (%0.05–%0.5) | 1,080 | 44.8% |
+| orta (%0.5–%5) | 1,071 | 44.4% |
+| büyük (>%5) | 111 | 4.6% |
+
