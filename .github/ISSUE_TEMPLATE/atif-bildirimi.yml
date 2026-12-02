@@ -1,0 +1,37 @@
+name: Atıf / kullanım bildirimi
+description: Bu veri setini bir raporda, makalede veya projede kullandıysanız bize bildirin.
+title: "[Atıf] "
+labels: ["atif"]
+body:
+  - type: input
+    id: team
+    attributes:
+      label: Takım / kurum / yazar
+    validations:
+      required: true
+  - type: input
+    id: work
+    attributes:
+      label: Çalışmanın adı
+      description: Rapor, makale, tez veya proje adı
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Bağlantı (varsa)
+  - type: input
+    id: year
+    attributes:
+      label: Yıl
+  - type: textarea
+    id: usage
+    attributes:
+      label: Veri setini nasıl kullandınız?
+      description: Örn. eğitim verisi, ön eğitim, karşılaştırma, yalnızca ekip içi deney
+  - type: checkboxes
+    id: list
+    attributes:
+      label: README'deki "Kullanan çalışmalar" listesine eklenmeyi kabul ediyorum
+      options:
+        - label: Evet, eklenebilir
